@@ -27,7 +27,6 @@ The testing covers:
 
 ## Repository Structure
 
-```text
 morgue-escape-room-qa/
 ├── README.md
 ├── test-plan/
@@ -40,3 +39,38 @@ morgue-escape-room-qa/
 │   └── bug-report-template.md
 └── evidence/
     └── README.md
+
+## Testing Progress
+
+Manual testing has been completed for all 19 planned test cases.
+
+| Status | Count |
+|---|---:|
+| PASS | 19 |
+| FAIL | 0 |
+| BLOCKED | 0 |
+| NOT RUN | 0 |
+| **Total** | **19** |
+
+All test execution results are documented in `test-execution/execution-log.md`.
+
+## Known Limitations
+
+- The Settings button is visible but its functionality is not implemented.
+- This behavior was confirmed during testing and documented as a known limitation.
+
+## Test Documentation
+
+- [Test Plan](test-plan/test-plan.md)
+- [Test Cases](test-cases/test-cases.csv)
+- [Test Execution Log](test-execution/execution-log.md)
+- [Bug Report Template](bug-reports/bug-report-template.md)
+- [Evidence](evidence/README.md)
+
+## Notes
+
+- The game was developed as a university project.
+- Some code was created with AI assistance.
+- Third-party assets are used in the original game.
+- The game build and original assets are not included in this repository.
+- This repository contains QA documentation only.
