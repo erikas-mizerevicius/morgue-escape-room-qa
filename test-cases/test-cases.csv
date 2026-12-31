@@ -1,0 +1,20 @@
+Test Case ID,Title,Priority,Preconditions,Steps,Expected Result,Actual Result,Status,Notes / Evidence
+MRE-001,Launch the game,High,Game build is available,1. Launch the game,The game opens and displays the main menu.,,NOT RUN,
+MRE-002,Open the introductory narrative,High,Main menu is displayed,1. Select Play,The introductory narrative screen is displayed.,,NOT RUN,
+MRE-003,Verify introductory narrative audio and text,Medium,Introductory narrative screen is displayed,1. Start or continue the narrative playback,The narrative audio and corresponding text are presented as intended.,,NOT RUN,
+MRE-004,Open the Settings option,Low,Main menu is displayed,1. Select Settings,Current behaviour is recorded; the option is known to be unimplemented.,,NOT RUN,Known limitation
+MRE-005,Quit from the main menu,Medium,Main menu is displayed,1. Select Quit,The application exits as expected for the current build environment.,,NOT RUN,
+MRE-006,Move the player using WASD,High,Player is in the morgue gameplay scene,1. Press W A S and D individually,The player moves in the corresponding directions.,,NOT RUN,
+MRE-007,Control the camera using the mouse,Medium,Player is in the morgue gameplay scene,1. Move the mouse,The camera responds to mouse movement as intended.,,NOT RUN,
+MRE-008,Open the freezer door,High,Player is at the starting freezer,1. Perform the required interaction to open the freezer door,The freezer door opens and allows the player to leave.,,NOT RUN,
+MRE-009,Collect an item,High,An interactable item is available,1. Approach the item 2. Perform the required interaction,The item is collected and the inventory updates as intended.,,NOT RUN,
+MRE-010,Use an inventory item,High,An item has been collected and a relevant interaction is available,1. Select the item 2. Use it on the relevant object,The item is used correctly or the game provides appropriate feedback.,,NOT RUN,
+MRE-011,Use a key on a matching lock,High,A required key has been collected and a matching lock is available,1. Interact with the matching lock using the key,The matching lock is unlocked as intended.,,NOT RUN,
+MRE-012,Enter a code into a keypad,High,A keypad and its required code are available,1. Interact with the keypad 2. Enter the known code 3. Submit it,The correct code is accepted and the associated progression occurs.,,NOT RUN,
+MRE-013,Enter an incorrect keypad code,Medium,A keypad is available,1. Interact with the keypad 2. Enter an incorrect code 3. Submit it,The incorrect code is rejected and the game provides appropriate feedback.,,NOT RUN,
+MRE-014,Inspect a clue or note,Medium,A note or clue is available,1. Interact with the note or clue,The clue can be viewed and its information is presented clearly.,,NOT RUN,
+MRE-015,Trigger a killer inspection,High,Player is in the morgue gameplay scene and an inspection can occur,1. Continue gameplay until an inspection begins,The killer inspection sequence starts and the countdown is displayed or otherwise communicated.,,NOT RUN,
+MRE-016,Hide successfully during a killer inspection,High,Inspection has started and the player can reach the freezer,1. Restore the required room state 2. Enter the freezer 3. Close the freezer before the 20-second timer expires,The player avoids detection and survives the inspection.,,NOT RUN,Timer configured to 20 seconds in Unity Inspector
+MRE-017,Fail a killer inspection,High,Inspection has started,1. Deliberately fail one of the inspection requirements,The gas punishment occurs and the game transitions to the defeat outcome.,,NOT RUN,
+MRE-018,Reach the victory ending,High,All required escape objectives can be completed,1. Complete the required puzzles and escape,The victory ending screen is displayed with its narrative audio and text.,,NOT RUN,
+MRE-019,Reach the defeat ending,High,A valid defeat condition can be triggered,1. Trigger a defeat condition,The defeat ending screen is displayed with its narrative audio and text.,,NOT RUN,
