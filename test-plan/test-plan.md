@@ -66,9 +66,9 @@ The following details must be recorded before test execution:
 
 | Item | Value |
 |---|---|
-| Operating system | To be recorded |
-| Game build / version | To be recorded |
-| Unity version | To be recorded |
+| Operating system | Windows 11 |
+| Game build / version | Unity Editor Play Mode |
+| Unity version | 2022.3.2f1 |
 | Display resolution | To be recorded |
 | Input devices | Keyboard and mouse |
 | Player movement | WASD |
