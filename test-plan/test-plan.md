@@ -10,9 +10,9 @@ Testing will focus on verifying the main gameplay flow, puzzle interactions, inv
 
 - **Application:** Morgue Escape Room
 - **Application type:** 3D Unity game
-- **Build / version:** To be recorded
-- **Platform:** To be recorded
-- **Unity version:** To be recorded
+- **Operating system:** Windows 11
+- **Unity version:** 2022.3.2f1
+- **Input devices:** Keyboard and mouse
 
 ## 3. Game Overview
 
