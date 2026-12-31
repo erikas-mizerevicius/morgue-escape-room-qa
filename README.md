@@ -27,6 +27,7 @@ The testing covers:
 
 ## Repository Structure
 
+```text
 morgue-escape-room-qa/
 ├── README.md
 ├── test-plan/
@@ -39,7 +40,7 @@ morgue-escape-room-qa/
 │   └── bug-report-template.md
 └── evidence/
     └── README.md
-
+```
 ## Testing Progress
 
 Manual testing has been completed for all 19 planned test cases.
